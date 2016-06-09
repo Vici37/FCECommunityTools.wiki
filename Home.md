@@ -31,7 +31,7 @@ These are things. Proper description later.
 
 
 
-[CommunityItemInterface]:https://github.com/Vici37/FCECommunityTools/blob/master/CommunityItemInterface.cs
+[CommunityItemInterface]:https://github.com/Vici37/FCECommunityTools/wiki/CommunityItemInterface
 [MachineHelper]:https://github.com/Vici37/FCECommunityTools/blob/master/CommunityUtil.cs
 [SegmentHelper]:https://github.com/Vici37/FCECommunityTools/blob/master/SegmentEntityUtil.cs
 [ItemBaseHelper]:https://github.com/Vici37/FCECommunityTools/blob/master/ItemBaseUtil.cs
