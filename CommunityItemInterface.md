@@ -16,14 +16,14 @@ This is a simple interface that hopes to act as a stop gap to allow communicatin
 ## Methods
 
 ### Available Methods:
-+ [Has Item][HasItem]
-+ [Has Items][HasItems]
-+ [Has Items Optional][HasItemsOptional]
-+ [Has Free Space][HasFreeSpace]
-+ [Get Free Space][GetFreeSpace]
-+ [Give Item][GiveItem]
-+ [Take Any Item][TakeAnyItem]
-+ [Take Item][TakeItem]
++ [`Boolean HasItem(ItemBase)`][HasItem]
++ [`Boolean HasItems()`][HasItems]
++ [`Boolean HasItems(ItemBase, out Int32)`][HasItemsOptional]
++ [`Boolean HasFreeSpace(UInt32)`][HasFreeSpace]
++ [`Int32 GetFreeSpace()`][GetFreeSpace]
++ [`Boolean GiveItem(ItemBase)`][GiveItem]
++ [`ItemBase TakeAnyItem()`][TakeAnyItem]
++ [`ItemBase TakeItem(ItemBase)`][TakeItem]
 
 ### Has Item
 Definition: `Boolean HasItem(ItemBase)`  
