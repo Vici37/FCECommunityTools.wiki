@@ -8,7 +8,7 @@ If the link goes to code, than that means that there is no Wiki page for it.
 
 Holding everything together with glue! These are the interfaces that FCE Community Tools provide, to allow mods to communicate to each other easier.
 
-+ [CommunityItemInterface][CommunityItemInterface]
++ [CommunityItemInterface][CommunityItemInterface] _(Deprecated)_
 
 ***
 
@@ -26,7 +26,7 @@ Generic methods that make your life easier...hopefully. FCE Community Tools curr
 
 These are things. Proper description later.
 
-* [ItemInterop][ItemInteropTool]
+* [ItemInterop][ItemInteropTool] _(Deprecated)_
 
 
 
